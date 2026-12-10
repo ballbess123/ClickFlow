@@ -1,0 +1,1 @@
+If you’re watching this, I should mention that this project was originally written for my own personal use, and I only added the settings for your sake.)

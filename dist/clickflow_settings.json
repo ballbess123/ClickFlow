@@ -1,0 +1,13 @@
+{
+  "appearance_mode": "Dark",
+  "accent_color": "Blue",
+  "hotkey": "F6",
+  "action": "Mouse",
+  "mouse_button": "Left",
+  "key": "",
+  "interval_ms": "100",
+  "limit": "0",
+  "delay_sec": "0",
+  "window_width": 760,
+  "window_height": 660
+}
